@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "required": ["user", "token"],
+  "properties": {
+    "token": { "type": "string", "minLength": 20 },
+    "user": {
+      "type": "object",
+      "required": ["_id", "firstName", "lastName", "email"],
+      "properties": {
+        "_id":       { "type": "string" },
+        "firstName": { "type": "string" },
+        "lastName":  { "type": "string" },
+        "email":     { "type": "string" }
+      }
+    }
+  }
+}
